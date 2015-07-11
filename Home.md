@@ -1,7 +1,7 @@
 Welcome to the reeserc.github.io wiki!
 
 A place to organize links to useful resources related to:
-* Web Development
+* [Web Development](https://github.com/reeserc/reeserc.github.io/wiki/Web-Development)
 * Responsive Design
 * JavaScript
 * Python
